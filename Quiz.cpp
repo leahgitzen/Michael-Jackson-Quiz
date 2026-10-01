@@ -3,7 +3,7 @@
 using namespace std;
 
 void Quiz::readQuizFromFile(string filename) {
-    // TODO: Reset/clear the vector of Questions
+    questions.clear();
 
 
     // Open the file
@@ -51,7 +51,7 @@ void Quiz::readQuizFromFile(string filename) {
             q.addAnswer(message, correct);
         }
 
-        // TODO: Add the Question to vector field
+        questions.push_back(q);
 
 
         // Increment question number
@@ -60,7 +60,33 @@ void Quiz::readQuizFromFile(string filename) {
     inFile.close();
 }
 
-// TODO: Implement the other methods of the Quiz class here
+Question Quiz::getQuestion(int index) const {
+    return questions[index];
+}
+
+Question Quiz::getQuestion(string prompt) const {
+    for (const Question& q : questions) {
+        if (q.getPrompt() == prompt) {
+            return q;
+        }
+    }
+}
+
+void Quiz::setTitle(string title) {
+    this->title = title;
+}
+
+void Quiz::addQuestion(Question newQuestion) {
+    questions.push_back(newQuestion);
+}
+
+bool Quiz::removeQuestion(int index) {
+    //TODO
+}
+
+bool Quiz::removeQuestion(string prompt) {
+    //TODO
+}
 
 
 void Quiz::takeQuiz(string filename, ostream& outs, istream& ins) {
@@ -78,7 +104,7 @@ void Quiz::takeQuiz(string filename, ostream& outs, istream& ins) {
     int index;
     // Print each question and get answer from user
     // TODO: the next line should loop through the vector field
-    for (Question& q : /* put your component field here */) {
+    for (Question& q : questions) {
         totalPointsPossible += q.getPoints();
 
         // Print the question
