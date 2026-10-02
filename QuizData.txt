@@ -1,31 +1,116 @@
-So You Think You're a C++ Programmer?
-3
-How many main functions does a C++ project have?
-1
+Michael Jackson Quiz
+10
+How many Grammys did Michael Jackson win at the 1984 Grammys, setting a world record?
 4
-0
-0
+4
 1
+0
+8
 1
-2
+24
 0
 3
 0
-What is the file extension on a C++ header file?
+What was the name of Michael Jackson's 2001 album?
+4
+4
+Unbreakable
+0
+Invincible
 1
-3
-.cpp
+Heal the World
 0
-.h
+Thriller
+0
+What are the names of Michael Jackson's children?
+4
+4
+Wayne, Onika, and Aubrey
+0
+Charles and Mickey
+0
+Paris, Prince, and Bigi
 1
-.txt
+Foster, Prince, Barry
 0
-What symbol(s) do you use to start a line comment in C++?
-2
-3
-//
+What charity single did Michael Jackson co-write with Lionel Richie?
+4
+4
+We Are the World
 1
-\\
+Do They Know its Christmas?
 0
-#
+Made in Heaven
 0
+Earth Song
+0
+When did Michael Jackson first premiere the Moonwalk?
+4
+4
+1999 Grammys
+0
+1979 CMAs
+0
+1984 VMAs
+0
+Motown 25
+1
+What song did he perform while debuting the Moonwalk?
+4
+4
+Billie Jean
+1
+Thriller
+0
+Don't Stop 'Till You Get Enough
+0
+Off the Wall
+0
+What was the name of the group Michael Jackson performed in as a child?
+4
+4
+The Beach Boys
+0
+The Partridge Family
+0
+The Jackson 5
+1
+The 1975
+0
+The Jackson 5 became The Jacksons after they signed with Epic Records, what member stayed loyal to Motown?
+5
+4
+Jermaine Jackson
+1
+Jermajesty Jackson
+0
+Janet Jackson
+0
+Tito Jackson
+0
+In what city did Michael Jackson grow up in?
+4
+4
+Chicago, Illinois
+0
+Gary, Indiana
+1
+Detroit, Michigan
+0
+Pittsburgh, Pennsylvania
+0
+On what hit single did Michael Jackson provide secret background vocals for?
+30
+4
+A Change is Gonna Come - Sam Cooke
+0
+Somebody's Watching Me - Rockwell
+1
+What's Going On? - Marvin Gaye
+0
+Hot Stuff - Donna Summer
+
+
+
+
+

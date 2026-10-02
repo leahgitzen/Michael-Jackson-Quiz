@@ -47,11 +47,11 @@ Create a `testing.cpp` file and put a `main` function in it that creates `Questi
 ## Questions
 Answer the following prompts here in your `README.md` file:
 * Give three examples of classes that would make sense to implement with the Has-A relationship (e.g. Car has an Engine):
-  1.  
-  2. 
-  3. 
+  1.  book has an author
+  2. employee has a salary
+  3. student has an id number
 * Describe in your own words the benefit(s) of the component relationship.
-
+Component relationships allow for more flexibility in code without constraints that come with the use of inheritance
 
 ## Grading
 

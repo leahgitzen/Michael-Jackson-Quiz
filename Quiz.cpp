@@ -2,6 +2,12 @@
 #include <fstream>
 using namespace std;
 
+Quiz::Quiz() {
+    title = "";
+    totalPointsPossible = 0;
+    totalPointsCorrect = 0;
+}
+
 void Quiz::readQuizFromFile(string filename) {
     questions.clear();
 
@@ -60,10 +66,12 @@ void Quiz::readQuizFromFile(string filename) {
     inFile.close();
 }
 
+// gets question
 Question Quiz::getQuestion(int index) const {
     return questions[index];
 }
 
+// gets question
 Question Quiz::getQuestion(string prompt) const {
     for (const Question& q : questions) {
         if (q.getPrompt() == prompt) {
@@ -72,20 +80,31 @@ Question Quiz::getQuestion(string prompt) const {
     }
 }
 
+// sets quiz title
 void Quiz::setTitle(string title) {
     this->title = title;
 }
 
+// adds a question
 void Quiz::addQuestion(Question newQuestion) {
     questions.push_back(newQuestion);
 }
 
+// removes a question
 bool Quiz::removeQuestion(int index) {
-    //TODO
+    if (index < 0 || index >= questions.size()) {
+        return false;
+    }
 }
 
+// removes a question
 bool Quiz::removeQuestion(string prompt) {
-    //TODO
+    for (int i = 0; i < questions.size(); ++i) {
+        if (questions[i].getPrompt() == prompt) {
+            questions.erase(questions.begin() + i);
+            return true;
+        }
+    }
 }
 
 
@@ -103,7 +122,6 @@ void Quiz::takeQuiz(string filename, ostream& outs, istream& ins) {
     string input;
     int index;
     // Print each question and get answer from user
-    // TODO: the next line should loop through the vector field
     for (Question& q : questions) {
         totalPointsPossible += q.getPoints();
 
@@ -114,11 +132,8 @@ void Quiz::takeQuiz(string filename, ostream& outs, istream& ins) {
         getline(ins, input);
         // Input validation
         while (input.size() != 1 || tolower(input[0]) < 'a' || tolower(input[0]) >= ('a' + q.getNumAnswers())) {
-            // TODO: There is invalid input.
-            // Print "Invalid input. Try again: " to outs
-            // Use getline to read from ins into input
-            // Note that with string/character invalid input, the stream stays in a good state so you do not need to clear the stream or get rid of the junk input like you do with int/float type validation.
-
+            outs << "Pick a letter a, b, c, or d " << endl;
+            getline(ins, input);
         }
 
         // Get the index of the answer based on the input from the user
